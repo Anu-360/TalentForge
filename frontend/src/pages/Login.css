@@ -1,0 +1,157 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+}
+
+.left-panel {
+  flex: 1;
+  position: relative;
+  background: url("/logo.jpg") no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 60px;
+  overflow: hidden;
+}
+
+/* Strong gradient overlay (key improvement) */
+.left-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.85),
+    rgba(37, 99, 235, 0.6),
+    rgba(0, 0, 0, 0.7)
+  );
+  z-index: 1;
+}
+
+.left-panel h1 {
+  position: relative;
+  z-index: 2;
+  font-size: 52px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.left-panel p {
+  position: relative;
+  z-index: 2;
+  font-size: 18px;
+  color: #e2e8f0;
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+.left-panel h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin-top: 10px;
+  background: linear-gradient(90deg, #3b82f6, #9333ea);
+  border-radius: 10px;
+}
+
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+  max-width: 420px;
+  margin: auto;
+}
+
+/* FORM ROW */
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-top: 18px;
+}
+
+/* LABEL */
+.form-row label {
+  width: 140px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* INPUT (COMMON WIDTH) */
+.form-row input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* PASSWORD CONTAINER (FIX WIDTH ISSUE) */
+.password-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1; /* ensures same width as email */
+}
+
+/* INPUT INSIDE PASSWORD */
+.password-container input {
+  flex: 1;
+}
+
+/* EYE ICON OUTSIDE */
+.eye-icon {
+  cursor: pointer;
+  font-size: 12px;
+  color: #555;
+}
+
+/* FORGOT PASSWORD ALIGN */
+.forgot {
+  margin-left: 140px;
+  margin-top: 6px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.forgot a {
+  font-size: 13px;
+  color: #4f46e5;
+  text-decoration: none;
+}
+
+/* BUTTON ROW */
+.button-row {
+  display: flex;
+  gap: 15px;
+  margin-left: 100px; /* align with inputs */
+  margin-top: 20px;
+}
+
+/* BOTH BUTTONS */
+.primary-btn,
+.secondary-btn {
+  flex: 1; /* equal width */
+  padding: 6px;
+  border-radius: 12px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* LOGIN */
+.primary-btn {
+  background: #2f5fd0;
+  color: white;
+}
+
+/* SSO */
+.secondary-btn {
+  background: #d1d5db;
+  color: #444;
+}
